@@ -1,0 +1,71 @@
+{
+  "dataset_name": "UNSW-NB15",
+  "dataset_source": "Local Kaggle parquet files",
+  "sample_count": 257673,
+  "feature_count": 31,
+  "train_size": 175341,
+  "test_size": 82332,
+  "centralized": {
+    "accuracy": 0.88320458630909,
+    "precision": 0.8511897738446411,
+    "recall": 0.954800141180623,
+    "f1": 0.9000228733026969
+  },
+  "federated": {
+    "accuracy": 0.6684156828450664,
+    "precision": 0.6245028722934158,
+    "recall": 0.9976175769875585,
+    "f1": 0.7681489282195876,
+    "rounds": 5,
+    "clients": 4
+  },
+  "class_distribution": {
+    "0": 93000,
+    "1": 164673
+  },
+  "feature_importance": {
+    "sload": 0.11577358266990222,
+    "dload": 0.0981215762894919,
+    "ackdat": 0.08143567299179753,
+    "rate": 0.07993055050447599,
+    "dmean": 0.07511651528019402,
+    "tcprtt": 0.05236422376651963,
+    "smean": 0.05065353461555831,
+    "dinpkt": 0.048948676916391744,
+    "sbytes": 0.04886482847529486,
+    "synack": 0.04647182256263146,
+    "dbytes": 0.0453810625601377,
+    "dur": 0.0434621760178233,
+    "dpkts": 0.03666866260397893,
+    "sinpkt": 0.03641656764828829,
+    "ct_dst_sport_ltm": 0.020475811465920136,
+    "dloss": 0.01802519357432597,
+    "spkts": 0.016757618020385816,
+    "sjit": 0.015351377774151242,
+    "ct_src_dport_ltm": 0.014556833814229404,
+    "djit": 0.012600017649877296,
+    "sloss": 0.011660068542845424,
+    "swin": 0.007970204894184072,
+    "is_sm_ips_ports": 0.006269593846275579,
+    "ct_flw_http_mthd": 0.005632326873119504,
+    "trans_depth": 0.0040600196335833115,
+    "response_body_len": 0.002585600829165818,
+    "stcpb": 0.0023811282249121225,
+    "dtcpb": 0.001210362852840278,
+    "dwin": 0.0007164908759336012,
+    "ct_ftp_cmd": 9.262732040018252e-05,
+    "is_ftp_login": 4.527090536422062e-05
+  },
+  "notes": [
+    "Current prototype uses pandas for MVP development; Spark is included as the scalable preprocessing path for large distributed traffic logs."
+  ],
+  "spark_note": "Spark preprocessing is optional in this MVP. When PySpark is installed, the data cleaning, feature engineering, and distributed batch scoring steps can be migrated from pandas to Spark DataFrames.",
+  "output_paths": {
+    "metrics_csv": "C:\\Users\\charitha nl\\OneDrive\\Desktop\\Data science project\\artifacts\\metrics\\model_comparison.csv",
+    "summary_json": "C:\\Users\\charitha nl\\OneDrive\\Desktop\\Data science project\\artifacts\\metrics\\summary.json",
+    "class_distribution_plot": "C:\\Users\\charitha nl\\OneDrive\\Desktop\\Data science project\\artifacts\\plots\\class_distribution.png",
+    "feature_importance_plot": "C:\\Users\\charitha nl\\OneDrive\\Desktop\\Data science project\\artifacts\\plots\\feature_importance.png",
+    "confusion_matrix_plot": "C:\\Users\\charitha nl\\OneDrive\\Desktop\\Data science project\\artifacts\\plots\\confusion_matrices.png",
+    "comparison_plot": "C:\\Users\\charitha nl\\OneDrive\\Desktop\\Data science project\\artifacts\\plots\\model_comparison.png"
+  }
+}
